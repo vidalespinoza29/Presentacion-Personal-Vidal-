@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vidal Jonatan Espinoza Alanoca</title>
+
+    <style>
+        body {
+            background-image: url("https://img.freepik.com/vector-gratis/acuarela-pintada-mano-fondo-acuarela-abstracto_23-2149018547.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        .carrusel img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px;
+            font-size: 18px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        iframe {
+            border-radius: 10px;
+        }
+
+        a {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Mi Página Personal</h1>
+
+    
+    <h2>Mis Fotos</h2>
+    <div class="carrusel">
+        <img id="imagenCarrusel" src="FOTO1.jpg">
+        <br><br>
+        <button onclick="anterior()">⬅</button>
+        <button onclick="siguiente()">➡</button>
+    </div>
+
+    
+    <h2>Datos Personales</h2>
+    <p><strong>Nombre:</strong> Vidal Jonatan Espinoza Alanoca</p>
+    <p><strong>Edad:</strong> 23 años</p>
+    <p><strong>Correo:</strong> ve23257@gmail.com</p>
+    <p><strong>Teléfono:</strong> 64193962</p>
+
+    
+    <h2>Datos Generales</h2>
+    <p><strong>Carrera:</strong> Ingeniería de Sistemas</p>
+    <p><strong>Universidad:</strong> Universidad Salesiana de Bolivia</p>
+    <p><strong>Semestre:</strong> Séptimo</p>
+    <p><strong>Ciudad:</strong> La Paz</p>
+    <p><strong>Dirección de Vivienda:</strong> Calle Laja, Av. Calama</p>
+
+   
+    <h2>Canción Favorita</h2>
+    <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/dezRb6MaUnM" 
+        allowfullscreen>
+    </iframe>
+
+    
+    <h2>Juego Favorito</h2>
+    <p>
+        <a href="https://ff.garena.com/" target="_blank">
+            Jugar Free Fire 
+        </a>
+    </p>
+
+    
+    <h2>Redes Sociales</h2>
+    <p>
+        <strong>Facebook:</strong> 
+        <a href="https://www.facebook.com/share/1BUcGBUJTq/" target="_blank">
+            Ir a mi perfil
+        </a>
+
+    </p>
+
+    <p> 
+        <strong>Histagram:</strong> 
+        <a href="https://www.instagram.com/vidales_espinoza?igsh=MWpnbzhvZzk1amM5Ng==" target="_blank">
+            Ir a mi perfil
+        </a>
+    </p>
+
+    
+    
+    <script>
+        let imagenes = [
+            "FOTO1.jpg",
+            "FOTO2.jpg",
+            "FOTO3.jpg"
+        ];
+
+        let indice = 0;
+
+        function mostrarImagen() {
+            document.getElementById("imagenCarrusel").src = imagenes[indice];
+        }
+
+        function siguiente() {
+            indice++;
+            if (indice >= imagenes.length) {
+                indice = 0;
+            }
+            mostrarImagen();
+        }
+
+        function anterior() {
+            indice--;
+            if (indice < 0) {
+                indice = imagenes.length - 1;
+            }
+            mostrarImagen();
+        }
+    </script>
+
+</body>
+</html>
